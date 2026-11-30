@@ -1,6 +1,6 @@
 <img src="junkerlabs-icon.png" alt="junker.labs" width="96" height="96">
 
-# junker.labs
+# tecnara
 
 **AI apps, governed.** · *Fachbereiche bauen. IT behält den Überblick.*
 
